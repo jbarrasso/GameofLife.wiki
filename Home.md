@@ -20,7 +20,7 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+
 
 #### Gameplay Mechanics
 [detail the game mechanics, do not include anything about theme/artwork]
